@@ -32,8 +32,8 @@ MonoBehaviour:
           rid: 9034150667577196747
         BlackboardGroupReferences: []
         Root:
-          rid: 9034150667577196835
-        m_VersionTimestamp: 639322687473669498
+          rid: 9034150668583567502
+        m_VersionTimestamp: 639322715193234464
     - rid: 9034150667577196747
       type: {class: BlackboardReference, ns: Unity.Behavior, asm: Unity.Behavior}
       data:
@@ -44,9 +44,11 @@ MonoBehaviour:
       type: {class: Blackboard, ns: Unity.Behavior, asm: Unity.Behavior}
       data:
         m_Variables:
-        - rid: 9034150667577196825
-        - rid: 9034150667577196826
-    - rid: 9034150667577196825
+        - rid: 9034150668583567491
+        - rid: 9034150668583567492
+        - rid: 9034150668583567493
+        - rid: 9034150668583567494
+    - rid: 9034150668583567491
       type: {class: 'BlackboardVariable`1[[UnityEngine.GameObject, UnityEngine.CoreModule]]', ns: Unity.Behavior, asm: Unity.Behavior}
       data:
         GUID:
@@ -54,7 +56,7 @@ MonoBehaviour:
           m_Value1: 0
         Name: Self
         m_Value: {fileID: 0}
-    - rid: 9034150667577196826
+    - rid: 9034150668583567492
       type: {class: 'BlackboardVariable`1[[UnityEngine.GameObject, UnityEngine.CoreModule]]', ns: Unity.Behavior, asm: Unity.Behavior}
       data:
         GUID:
@@ -62,55 +64,23 @@ MonoBehaviour:
           m_Value1: 13268017053231831776
         Name: PlayerTarget
         m_Value: {fileID: 0}
-    - rid: 9034150667577196829
+    - rid: 9034150668583567493
       type: {class: 'BlackboardVariable`1[[System.Single, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
       data:
         GUID:
-          m_Value0: 0
-          m_Value1: 0
-        Name: 
-        m_Value: 1
-    - rid: 9034150667577196830
-      type: {class: 'BlackboardVariable`1[[System.Single, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+          m_Value0: 6548081511910452548
+          m_Value1: 9723827238787113291
+        Name: Sight
+        m_Value: 15
+    - rid: 9034150668583567494
+      type: {class: 'BlackboardVariable`1[[UnityEngine.GameObject, UnityEngine.CoreModule]]', ns: Unity.Behavior, asm: Unity.Behavior}
       data:
         GUID:
-          m_Value0: 0
-          m_Value1: 0
-        Name: 
-        m_Value: 0.2
-    - rid: 9034150667577196831
-      type: {class: 'BlackboardVariable`1[[System.String, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
-      data:
-        GUID:
-          m_Value0: 0
-          m_Value1: 0
-        Name: 
-        m_Value: SpeedMagnitude
-    - rid: 9034150667577196832
-      type: {class: 'BlackboardVariable`1[[System.Single, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
-      data:
-        GUID:
-          m_Value0: 0
-          m_Value1: 0
-        Name: 
-        m_Value: 1
-    - rid: 9034150667577196833
-      type: {class: 'BlackboardVariable`1[[Unity.Behavior.NavigateToTargetAction/TargetPositionMode, Unity.Behavior]]', ns: Unity.Behavior, asm: Unity.Behavior}
-      data:
-        GUID:
-          m_Value0: 0
-          m_Value1: 0
-        Name: 
-        m_Value: 0
-    - rid: 9034150667577196834
-      type: {class: 'BlackboardVariable`1[[System.Boolean, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
-      data:
-        GUID:
-          m_Value0: 0
-          m_Value1: 0
-        Name: 
-        m_Value: 1
-    - rid: 9034150667577196835
+          m_Value0: 11599396272015251519
+          m_Value1: 13890272078964217937
+        Name: CollidedObject
+        m_Value: {fileID: 0}
+    - rid: 9034150668583567502
       type: {class: Start, ns: Unity.Behavior, asm: Unity.Behavior}
       data:
         ID:
@@ -121,10 +91,10 @@ MonoBehaviour:
         m_Parent:
           rid: -2
         m_Child:
-          rid: 9034150667577196836
+          rid: 9034150668583567503
         Repeat: 1
         AllowMultipleRepeatsPerTick: 0
-    - rid: 9034150667577196836
+    - rid: 9034150668583567503
       type: {class: NavigateToTargetAction, ns: Unity.Behavior, asm: Unity.Behavior}
       data:
         ID:
@@ -133,23 +103,71 @@ MonoBehaviour:
         Graph:
           rid: 9034150667577196746
         m_Parent:
-          rid: 9034150667577196835
+          rid: 9034150668583567502
         Agent:
-          rid: 9034150667577196825
+          rid: 9034150668583567491
         Target:
-          rid: 9034150667577196826
+          rid: 9034150668583567492
         Speed:
-          rid: 9034150667577196829
+          rid: 9034150668583567504
         DistanceThreshold:
-          rid: 9034150667577196830
+          rid: 9034150668583567505
         AnimatorSpeedParam:
-          rid: 9034150667577196831
+          rid: 9034150668583567506
         SlowDownDistance:
-          rid: 9034150667577196832
+          rid: 9034150668583567507
         m_TargetPositionMode:
-          rid: 9034150667577196833
+          rid: 9034150668583567508
         FailIfUnreachable:
-          rid: 9034150667577196834
+          rid: 9034150668583567509
+    - rid: 9034150668583567504
+      type: {class: 'BlackboardVariable`1[[System.Single, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 0
+          m_Value1: 0
+        Name: 
+        m_Value: 1
+    - rid: 9034150668583567505
+      type: {class: 'BlackboardVariable`1[[System.Single, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 0
+          m_Value1: 0
+        Name: 
+        m_Value: 0.2
+    - rid: 9034150668583567506
+      type: {class: 'BlackboardVariable`1[[System.String, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 0
+          m_Value1: 0
+        Name: 
+        m_Value: SpeedMagnitude
+    - rid: 9034150668583567507
+      type: {class: 'BlackboardVariable`1[[System.Single, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 0
+          m_Value1: 0
+        Name: 
+        m_Value: 1
+    - rid: 9034150668583567508
+      type: {class: 'BlackboardVariable`1[[Unity.Behavior.NavigateToTargetAction/TargetPositionMode, Unity.Behavior]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 0
+          m_Value1: 0
+        Name: 
+        m_Value: 0
+    - rid: 9034150668583567509
+      type: {class: 'BlackboardVariable`1[[System.Boolean, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 0
+          m_Value1: 0
+        Name: 
+        m_Value: 1
 --- !u!114 &11400000
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -167,7 +185,7 @@ MonoBehaviour:
   m_Nodes:
   - rid: 9034150667577196751
   - rid: 9034150667577196776
-  m_VersionTimestamp: 639322687473669498
+  m_VersionTimestamp: 639322715193234464
   m_SerializedVersion: 3
   m_DebugInfo: {fileID: 6470711720234269665}
   m_RuntimeGraph: {fileID: -4445055007165860743}
@@ -249,7 +267,7 @@ MonoBehaviour:
     - rid: 9034150667577196751
       type: {class: StartNodeModel, ns: Unity.Behavior, asm: Unity.Behavior.Authoring}
       data:
-        Position: {x: -121.6, y: -83.20001}
+        Position: {x: -321.59998, y: -52.79999}
         ID:
           m_Value0: 8011501097126212246
           m_Value1: 8401185606078587748
@@ -277,7 +295,7 @@ MonoBehaviour:
     - rid: 9034150667577196776
       type: {class: ActionNodeModel, ns: Unity.Behavior, asm: Unity.Behavior.Authoring}
       data:
-        Position: {x: -88.999985, y: 59.299965}
+        Position: {x: -317, y: 231.29987}
         ID:
           m_Value0: 5630090858716563616
           m_Value1: 16413694388860116364
@@ -494,7 +512,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5c02bb70996b49eba31d0c206e28da24, type: 3}
   m_Name: EmmaChaseGraph Blackboard
   m_EditorClassIdentifier: Unity.Behavior::Unity.Behavior.RuntimeBlackboardAsset
-  VersionTimestamp: 639322684876492948
+  VersionTimestamp: 639322713276209767
   AssetID:
     m_Value0: 8411053259062241704
     m_Value1: 13258766062748517001
@@ -502,6 +520,8 @@ MonoBehaviour:
     m_Variables:
     - rid: 9034150667577196753
     - rid: 9034150667577196816
+    - rid: 9034150668583567372
+    - rid: 9034150668583567390
   m_SharedBlackboardVariableGuids: []
   references:
     version: 2
@@ -521,6 +541,22 @@ MonoBehaviour:
           m_Value0: 13112063612895463101
           m_Value1: 13268017053231831776
         Name: PlayerTarget
+        m_Value: {fileID: 0}
+    - rid: 9034150668583567372
+      type: {class: 'BlackboardVariable`1[[System.Single, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 6548081511910452548
+          m_Value1: 9723827238787113291
+        Name: Sight
+        m_Value: 15
+    - rid: 9034150668583567390
+      type: {class: 'BlackboardVariable`1[[UnityEngine.GameObject, UnityEngine.CoreModule]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 11599396272015251519
+          m_Value1: 13890272078964217937
+        Name: CollidedObject
         m_Value: {fileID: 0}
 --- !u!114 &6470711720234269665
 MonoBehaviour:
@@ -553,7 +589,9 @@ MonoBehaviour:
   m_Variables:
   - rid: 9034150667577196754
   - rid: 9034150667577196812
-  m_VersionTimestamp: 639322684876492948
+  - rid: 9034150668583567360
+  - rid: 9034150668583567383
+  m_VersionTimestamp: 639322713276209767
   m_CommandBuffer:
     m_Commands: []
   m_RuntimeBlackboardAsset: {fileID: 1320656562752401783}
@@ -577,6 +615,26 @@ MonoBehaviour:
           m_Value0: 13112063612895463101
           m_Value1: 13268017053231831776
         Name: PlayerTarget
+        IsExposed: 1
+        m_IsShared: 0
+        m_Value: {fileID: 0}
+    - rid: 9034150668583567360
+      type: {class: 'TypedVariableModel`1[[System.Single, mscorlib]]', ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
+      data:
+        ID:
+          m_Value0: 6548081511910452548
+          m_Value1: 9723827238787113291
+        Name: Sight
+        IsExposed: 1
+        m_IsShared: 0
+        m_Value: 15
+    - rid: 9034150668583567383
+      type: {class: 'TypedVariableModel`1[[UnityEngine.GameObject, UnityEngine.CoreModule]]', ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
+      data:
+        ID:
+          m_Value0: 11599396272015251519
+          m_Value1: 13890272078964217937
+        Name: CollidedObject
         IsExposed: 1
         m_IsShared: 0
         m_Value: {fileID: 0}
