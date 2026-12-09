@@ -9,6 +9,9 @@ public class NoteInteractable : MonoBehaviour
     public Image noteImage;
     public Sprite noteSprite;
 
+    [Header("Audio")] 
+    public AudioSource noteAudio; 
+
     [Header("Interaction Prompt")]
     public GameObject readPrompt;
 
@@ -20,6 +23,12 @@ public class NoteInteractable : MonoBehaviour
 
     private void Start()
     {
+        
+        if (noteAudio == null)
+        {
+            noteAudio = GetComponent<AudioSource>();
+        }
+
         if (notePanel != null)
         {
             notePanel.SetActive(false);
@@ -120,6 +129,11 @@ public class NoteInteractable : MonoBehaviour
         noteImage.sprite = noteSprite;
         notePanel.SetActive(true);
         noteOpen = true;
+
+        if (noteAudio != null && noteAudio.clip != null)
+        {
+            noteAudio.PlayOneShot(noteAudio.clip);
+        }
 
         if (readPrompt != null)
         {
