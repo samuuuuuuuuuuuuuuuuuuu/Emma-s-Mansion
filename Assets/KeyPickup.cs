@@ -2,8 +2,15 @@ using UnityEngine;
 
 public class KeyPickup : MonoBehaviour
 {
+    public static bool HasKey { get; private set; }
+
     private AudioSource audioSource;
-    private bool isCollected = false;
+    private bool isCollected;
+
+    private void Awake()
+    {
+        HasKey = false;
+    }
 
     private void Start()
     {
@@ -12,19 +19,42 @@ public class KeyPickup : MonoBehaviour
 
     private void OnTriggerEnter(Collider other)
     {
-        if (other.CompareTag("Player") && !isCollected)
+        if (isCollected || !IsPlayer(other))
         {
-            isCollected = true;
-
-            // Make the key vanish and stop further collisions
-            GetComponent<Renderer>().enabled = false;
-            GetComponent<Collider>().enabled = false;
-
-            // Play the audio without cutting it off
-            if (audioSource != null)
-            {
-                audioSource.Play();
-            }
+            return;
         }
+
+        isCollected = true;
+        HasKey = true;
+
+        Debug.Log("Key collected. HasKey = " + HasKey);
+
+        // Hide the key visually.
+        Renderer[] renderers = GetComponentsInChildren<Renderer>();
+
+        foreach (Renderer keyRenderer in renderers)
+        {
+            keyRenderer.enabled = false;
+        }
+
+        // Stop the player from collecting it again.
+        Collider[] colliders = GetComponentsInChildren<Collider>();
+
+        foreach (Collider keyCollider in colliders)
+        {
+            keyCollider.enabled = false;
+        }
+
+        // Play the sound without destroying the object.
+        if (audioSource != null)
+        {
+            audioSource.Play();
+        }
+    }
+
+    private bool IsPlayer(Collider other)
+    {
+        return other.CompareTag("Player") ||
+               other.transform.root.CompareTag("Player");
     }
 }
