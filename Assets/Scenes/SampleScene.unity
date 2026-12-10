@@ -848,7 +848,7 @@ GameObject:
   - component: {fileID: 204148174}
   - component: {fileID: 204148173}
   m_Layer: 0
-  m_Name: RestartButton
+  m_Name: Title
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -918,9 +918,9 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 1010661624}
-        m_TargetAssemblyTypeName: Health, Assembly-CSharp
-        m_MethodName: RestartGame
+      - m_Target: {fileID: 1557339645}
+        m_TargetAssemblyTypeName: ReturnToTitle, Assembly-CSharp
+        m_MethodName: GoToTitle
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -8910,6 +8910,7 @@ GameObject:
   - component: {fileID: 1557339642}
   - component: {fileID: 1557339644}
   - component: {fileID: 1557339643}
+  - component: {fileID: 1557339645}
   m_Layer: 0
   m_Name: WinPanel
   m_TagString: Untagged
@@ -8975,6 +8976,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1557339641}
   m_CullTransparentMesh: 1
+--- !u!114 &1557339645
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1557339641}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bfa8161aab8813d4e8b0dd94b6a7f25b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ReturnToTitle
+  titleSceneName: StartScene
 --- !u!1 &1562396788
 GameObject:
   m_ObjectHideFlags: 0
