@@ -496,6 +496,25 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &97595041 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1034450928204766, guid: cbadd0ff450ed6f4d8d7f4224f6d0414, type: 3}
+  m_PrefabInstance: {fileID: 905871765}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &97595048
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 97595041}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9ce1a9e4a08100f4680ff744a2d36994, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CameraDoorScript.CameraOpenDoor
+  DistanceOpen: 3
+  text: {fileID: 0}
 --- !u!1 &136151771
 GameObject:
   m_ObjectHideFlags: 0
@@ -717,7 +736,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ec84eae0fc3dc93479b417ce8a4a7668, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  keyType: 0
 --- !u!82 &202554782
 AudioSource:
   m_ObjectHideFlags: 0
@@ -4727,7 +4745,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a47c0e07b0c59074ca50352c65f140d0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  FrontDoorKey: 0
 --- !u!1 &769293334
 GameObject:
   m_ObjectHideFlags: 0
@@ -5598,7 +5615,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4894436672217640, guid: cbadd0ff450ed6f4d8d7f4224f6d0414, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 65.24
+      value: 65.2
       objectReference: {fileID: 0}
     - target: {fileID: 4894436672217640, guid: cbadd0ff450ed6f4d8d7f4224f6d0414, type: 3}
       propertyPath: m_LocalRotation.w
@@ -5628,6 +5645,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 65059229088486860, guid: cbadd0ff450ed6f4d8d7f4224f6d0414, type: 3}
+      propertyPath: m_IsTrigger
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -5635,6 +5656,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 1621344227884394, guid: cbadd0ff450ed6f4d8d7f4224f6d0414, type: 3}
       insertIndex: -1
       addedObject: {fileID: 724730291}
+    - targetCorrespondingSourceObject: {fileID: 1034450928204766, guid: cbadd0ff450ed6f4d8d7f4224f6d0414, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 97595048}
   m_SourcePrefab: {fileID: 100100000, guid: cbadd0ff450ed6f4d8d7f4224f6d0414, type: 3}
 --- !u!1 &918062296
 GameObject:
@@ -6358,8 +6382,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dc47ff35f0cf34e428ec922909f5108b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  hasRoomKey: 0
-  hasFrontDoorKey: 0
 --- !u!1 &1032519627 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 1621344227884394, guid: cbadd0ff450ed6f4d8d7f4224f6d0414, type: 3}
@@ -6377,7 +6399,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 70f73bcf147847a4b85be3ba99ae1f13, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  RoomKey: 0
 --- !u!1 &1043448547
 GameObject:
   m_ObjectHideFlags: 0
@@ -7671,7 +7692,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ec84eae0fc3dc93479b417ce8a4a7668, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KeyPickup
-  keyType: 0
 --- !u!82 &1355003943
 AudioSource:
   m_ObjectHideFlags: 0
@@ -9664,6 +9684,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 65059229088486860, guid: cbadd0ff450ed6f4d8d7f4224f6d0414, type: 3}
+      propertyPath: m_IsTrigger
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -9671,6 +9695,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 1621344227884394, guid: cbadd0ff450ed6f4d8d7f4224f6d0414, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1032519629}
+    - targetCorrespondingSourceObject: {fileID: 1034450928204766, guid: cbadd0ff450ed6f4d8d7f4224f6d0414, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2077701937}
   m_SourcePrefab: {fileID: 100100000, guid: cbadd0ff450ed6f4d8d7f4224f6d0414, type: 3}
 --- !u!1001 &1753117442
 PrefabInstance:
@@ -13658,6 +13685,25 @@ Transform:
   m_Children: []
   m_Father: {fileID: 217606373}
   m_LocalEulerAnglesHint: {x: 0, y: 90, z: 0}
+--- !u!1 &2077701930 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1034450928204766, guid: cbadd0ff450ed6f4d8d7f4224f6d0414, type: 3}
+  m_PrefabInstance: {fileID: 1725329696}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &2077701937
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2077701930}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9ce1a9e4a08100f4680ff744a2d36994, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CameraDoorScript.CameraOpenDoor
+  DistanceOpen: 3
+  text: {fileID: 0}
 --- !u!1 &2091649905
 GameObject:
   m_ObjectHideFlags: 0
